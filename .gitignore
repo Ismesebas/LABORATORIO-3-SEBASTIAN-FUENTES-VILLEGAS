@@ -1,0 +1,6 @@
+# Archivos compilados de Java
+*.class
+
+# Scripts auxiliares de Python (solo para generar evidencias)
+*.py
+__pycache__/
